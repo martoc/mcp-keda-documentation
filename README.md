@@ -20,11 +20,11 @@ An MCP (Model Context Protocol) server that provides search and retrieval tools 
 
 ### Using the Container Image (Recommended)
 
-The `martoc/mcp-keda-documentation` container image is published to Docker Hub with the documentation index pre-built. Available for `linux/amd64` and `linux/arm64`.
+The `ghcr.io/martoc/mcp-keda-documentation` container image is published to the GitHub Container Registry with the documentation index pre-built. Available for `linux/amd64` and `linux/arm64`.
 
 ```bash
 # Pull and run the server
-docker run -i --rm martoc/mcp-keda-documentation:latest
+docker run -i --rm ghcr.io/martoc/mcp-keda-documentation:latest
 ```
 
 ### Building Locally with Docker
@@ -52,22 +52,22 @@ make run
 
 ## Container Image
 
-The `martoc/mcp-keda-documentation` container image is published to [Docker Hub](https://hub.docker.com/r/martoc/mcp-keda-documentation). It includes the pre-built documentation index so the server is ready to use immediately.
+The `ghcr.io/martoc/mcp-keda-documentation` container image is published to the [GitHub Container Registry](https://github.com/martoc/mcp-keda-documentation/pkgs/container/mcp-keda-documentation). It includes the pre-built documentation index so the server is ready to use immediately.
 
 | Property | Value |
 |----------|-------|
-| Registry | Docker Hub |
-| Image | `martoc/mcp-keda-documentation` |
+| Registry | GitHub Container Registry |
+| Image | `ghcr.io/martoc/mcp-keda-documentation` |
 | Platforms | `linux/amd64`, `linux/arm64` |
 | Base image | `python:3.12-slim` |
 | Index | Pre-built at image build time from `kedacore/keda-docs` `main` branch |
 
 ```bash
 # Pull the latest image
-docker pull martoc/mcp-keda-documentation:latest
+docker pull ghcr.io/martoc/mcp-keda-documentation:latest
 
 # Run the MCP server
-docker run -i --rm martoc/mcp-keda-documentation:latest
+docker run -i --rm ghcr.io/martoc/mcp-keda-documentation:latest
 ```
 
 ## Configuration
@@ -81,7 +81,7 @@ Add to your `.mcp.json` or global settings to use the published container image:
   "mcpServers": {
     "keda-documentation": {
       "command": "docker",
-      "args": ["run", "-i", "--rm", "martoc/mcp-keda-documentation:latest"]
+      "args": ["run", "-i", "--rm", "ghcr.io/martoc/mcp-keda-documentation:latest"]
     }
   }
 }
