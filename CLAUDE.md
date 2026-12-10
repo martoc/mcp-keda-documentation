@@ -34,19 +34,19 @@ graph LR
 - **Content path**: `content/` (no language subdirectory)
 - **Sections**: `docs`, `blog`, `troubleshooting`, `faq`, `root`
 
-## Docker Hub Image
+## Container Image
 
-The published container image is `martoc/mcp-keda-documentation` on [Docker Hub](https://hub.docker.com/r/martoc/mcp-keda-documentation).
+The published container image is `ghcr.io/martoc/mcp-keda-documentation` on the [GitHub Container Registry](https://github.com/martoc/mcp-keda-documentation/pkgs/container/mcp-keda-documentation).
 
 | Property | Value |
 |----------|-------|
-| Image | `martoc/mcp-keda-documentation` |
+| Image | `ghcr.io/martoc/mcp-keda-documentation` |
 | Platforms | `linux/amd64`, `linux/arm64` |
 | Base image | `python:3.12-slim` |
 | Index | Pre-built at image build time from `kedacore/keda-docs` `main` branch |
 
 ```bash
-docker run -i --rm martoc/mcp-keda-documentation:latest
+docker run -i --rm ghcr.io/martoc/mcp-keda-documentation:latest
 ```
 
 ## Development Commands
